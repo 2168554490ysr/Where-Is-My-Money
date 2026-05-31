@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(superpowers:brainstorming)",
+      "Skill(superpowers:brainstorming:*)",
+      "Skill(document-skills:xlsx)",
+      "Skill(document-skills:xlsx:*)",
+      "Bash(python -c ' *)",
+      "Bash(pip install *)",
+      "Bash(python -m pip install pandas openpyxl)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
